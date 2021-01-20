@@ -6,5 +6,5 @@ En este pequeño curso de variable compleja se presentan algunos contenidos bás
 
 ![Ejemplo de una transformación conforme.](https://k40.kn3.net/taringa/4/4/6/5/0/5//chzelada/B26.jpg?3405)  
 
-[Introducción a variable compleja](blob:https://www.youtube.com/66b3b476-5179-4058-8b31-a79a9aa0df2e)
+[Introducción a variable compleja](https://youtu.be/JLOvW28ftWo)
 
